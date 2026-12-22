@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Intelligent Study Planner — Pure HTML5, CSS3, ES6 JavaScript smart study scheduling and progress tracking website.">
+  <title>Help & About — Intelligent Study Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="isp-sidebar" aria-label="Primary Sidebar"></aside>
+    <div class="sidebar-overlay" id="isp-overlay"></div>
+
+    <div class="main-wrapper">
+      <header class="topbar" id="isp-topbar"></header>
+      <main class="page-content" id="page-root">
+        <noscript>Please enable JavaScript to use the Intelligent Study Planner.</noscript>
+      </main>
+      <footer class="page-footer" id="isp-footer"></footer>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/algorithm.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      ispBootPage('about');
+    });
+  </script>
+</body>
+</html>
